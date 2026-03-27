@@ -10,7 +10,7 @@ from langchain_community.embeddings.sentence_transformer import (
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 def embed_pdf(file_path : str):
-    chroma_client = chromadb.HttpClient(host=os.getenv("CHROMA_HOST"), port=int(os.getenv("CHROMA_PORT")), settings=Settings())
+    chroma_client = chromadb.HttpClient(host=os.getenv("CHROMA_HOST"), port=os.getenv("CHROMA_PORT"), settings=Settings())
     embedding_function = SentenceTransformerEmbeddings(model_name="all-MiniLM-L6-v2")
 
     loader = PyPDFLoader(file_path)

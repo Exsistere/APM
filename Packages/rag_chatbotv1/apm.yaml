@@ -1,0 +1,4 @@
+name: rag_chatbotv1
+version: 0.0.1
+entry_point: main.py
+requirements: requirements.txt
